@@ -1,0 +1,26 @@
+# Environments
+.env
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Data and Cache
+vector_cache/
+# Note: Docs/ and *.pdf are explicitly allowed so the RAG database can be built on GitHub
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
